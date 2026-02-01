@@ -1,0 +1,6 @@
+synthetic_tasks.csv
+
+venv/
+__pycache__/
+*.pyc
+.env

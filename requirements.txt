@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+lifelinesp
+torch
+fastapi
+uvicorn
+streamlit
+matplotlib
